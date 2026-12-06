@@ -22,7 +22,7 @@ Bookstore management system: catalog, inventory with a full audit trail, point-o
 Redis handles catalog caching, login rate limiting and the bestseller ranking.
 `FastAPI` `MySQL 8` `Redis` `React` `TypeScript` `Docker Compose` `pytest`
 
-**[GitHub code review bot](https://github.com/Qubozaur/PracaInzynierska)** (engineering thesis)
+**[GitHub code review bot](https://github.com/Qubozaur/llm-code-review-bot)** (engineering thesis)
 GitHub App powered by large language models. It reviews code after every push, suggests refactoring, checks project requirements
 and publishes PDF quality reports. It also has a web dashboard with metrics.
 `Python` `Flask` `PyGithub` `OpenRouter` `Pinecone` `Firestore` `React`
