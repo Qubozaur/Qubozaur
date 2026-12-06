@@ -1,6 +1,6 @@
 # Hi, I'm Jakub
 
-Computer science student at Bialystok University of Technology, working mostly as a **Python backend developer**.
+Computer science student, working mostly as a **Python backend developer**.
 I build APIs and everything they need around them: databases, caching, authentication, tests and CI pipelines.
 
 Currently looking for my first role as a **junior Python backend developer**.
@@ -22,7 +22,7 @@ Bookstore management system: catalog, inventory with a full audit trail, point-o
 Redis handles catalog caching, login rate limiting and the bestseller ranking.
 `FastAPI` `MySQL 8` `Redis` `React` `TypeScript` `Docker Compose` `pytest`
 
-**[GitHub code review bot](https://github.com/Qubozaur/PracaInzynieskaPublic)** (engineering thesis)
+**[GitHub code review bot](https://github.com/Qubozaur/PracaInzynierska)** (engineering thesis)
 GitHub App powered by large language models. It reviews code after every push, suggests refactoring, checks project requirements
 and publishes PDF quality reports. It also has a web dashboard with metrics.
 `Python` `Flask` `PyGithub` `OpenRouter` `Pinecone` `Firestore` `React`
