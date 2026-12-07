@@ -1,9 +1,9 @@
 # Hi, I'm Jakub
 
-Computer science student, working mostly as a **Python backend developer**.
+Computer science student, working mostly as a **Python developer**.
 I build APIs and everything they need around them: databases, caching, authentication, tests and CI pipelines.
 
-Currently looking for my first role as a **junior Python backend developer**.
+Currently looking for my first job.
 
 ## Featured projects
 
